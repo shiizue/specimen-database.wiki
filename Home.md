@@ -26,4 +26,17 @@ Create documentation explaining how to write queries and how to add new samples 
 Write formal documentation so laboratory members can maintain and use the database efficiently 
 If time allows, design a graphical user interface (GUI) to improve accessibility
 If time allows, incorporate more datasets into the database
+![Proposed Solution](https://github.com/user-attachments/assets/c5f235e8-cd1d-4dee-8bd0-d9ec4078f606)
 ### Workflow
+![Workflow](https://github.com/user-attachments/assets/ebf5eff2-dff0-4e8d-9534-1d3530b5ec57)
+## Milestones
+| Week | Sofia | Skye | Grace |
+|------|-------|------|-------|
+| March 9 | Learn basic SQL- what is it and how it works. Meet with Dr. Cunha. Work on the slides and include references | Learn basic SQL- what is it and how it works. Meet with Dr. Cunha. Work on markdown of design doc | Learn basic SQL- what is it and how it works. Meet with Dr. Cunha. Work on 2nd and 3rd paragraphs of overview + slides |
+| March 16 | Independent work on developing a database. Cleaning on Panama dataset | Independent work on developing a database. Cleaning on Panama dataset | Independent work on developing a database. Cleaning on Panama dataset |
+| March 23 | Compare databases and combine based on preferences | Compare databases and combine based on preferences | Compare databases and combine based on preferences |
+| March 30 | Data cleaning on additional La Palma for testing | Data cleaning on additional La Palma for testing | Data cleaning on additional La Palma for testing |
+| April 6 | Plan to have backend database done! | Plan to have backend database done! | Plan to have backend database done! |
+| April 13 | Focus on adding additional dataset | Focus on building GUI | Focus on writing documentation + helping with GUI/datasets |
+| April 20 | Focus on adding additional dataset. Make final slides. Write application note | Focus on building GUI. Make final slides. Write application note | Focus on writing documentation + helping with GUI/datasets. Make final slides. Write application note |
+| May 1 | Due date + presentation | Due date + presentation | Due date + presentation |
