@@ -7,6 +7,7 @@ Dr. Tauana Cunha's work involves sequencing the genomes of marine invertebrates,
 
 Developing a structured database also improves the long-term management and usability of research data. By organizing information into clearly defined tables with standardized fields, databases reduce redundancy and ensure that metadata are stored consistently across projects. This structure makes it easier for researchers to track samples, maintain accurate records, and retrieve information when needed. In addition, a well designed database facilitates collaboration within and between laboratories, as standardized data formats allow information to be shared and interpreted more easily. Ultimately, improving data organization and accessibility supports more efficient research workflows and helps ensure that valuable biological data remain usable for future analyses.
 
+### References
 Cunha, T. J., Lemer, S., Bouchet, P., Kano, Y., & Giribet, G. (2019). Putting keyhole limpets on the map: Phylogeny and biogeography of the globally distributed marine family Fissurellidae (Vetigastropoda, Mollusca). _Molecular Phylogenetics and Evolution_, 135, 249–269. https://doi.org/10.1016/j.ympev.2019.02.008
 
 ## Context
@@ -28,8 +29,11 @@ The cleaned tables will be uploaded into a SQL database, beginning with the Pana
 Tables will be linked to each other via unique identifiers, such as EventCode and specimen ID. This will allow a user to access any corresponding data that relates to their query (e.g. a user can search for all specimens from Panama and access their corresponding DNA extraction data).
 
 The four tables will include:
+
 **Event Data:** Data related to each collection event (a field expedition at a particular site on a particular date is considered one event) such as geographic information and collection date, with each entry's unique identifier being their EventCode.
+
 **Specimen Data:** Data related to individual specimens, such as taxonomic classification, voucher ID, and related museum. Entries will contain a unique specimen ID, and will be linked to Event Data via an associated EventCode.
+
 **DNA Extraction Data:** Data related to lab processing of samples, such as extraction date, storage location within the lab, and preservation medium. Entries will be linked via inclusion of their related specimen ID.
 
 The database will be tested with example queries. After finalizing the database with the Panama dataset, the La Palma data will be added to build upon the preestablished format and allow further testing.
